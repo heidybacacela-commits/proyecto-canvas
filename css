@@ -1,0 +1,22 @@
+/* Elimina márgenes y rellenos por defecto del navegador */
+body {
+  margin: 0; 
+  padding: 0;
+}
+
+/* Contenedor principal */
+.main-container {
+  background-color: rgb(14, 17, 33); /* Color de fondo */
+  height: 100vh; /* Ocupa toda la altura de la pantalla */
+
+  /* Centra el canvas */
+  display: flex;
+  justify-content: center; /* Centrado horizontal */
+  align-items: center;     /* Centrado vertical */
+}
+
+/* Estilo del canvas */
+canvas {
+  background-color: #ffffff; /* Fondo blanco */
+  cursor: crosshair; /* Cambia el cursor a tipo cruz (para dibujar) */
+}
